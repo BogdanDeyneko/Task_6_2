@@ -1,0 +1,38 @@
+from shop import Shop, Discount
+
+# --- Перша частина завдання ---
+store = Shop("TechMarket", "Онлайн-магазин електроніки")
+
+# Виведення атрибутів окремо
+print(store.shop_name)
+print(store.store_type)
+
+# Виклик методів
+store.describe_shop()
+store.open_shop()
+
+# --- Створення трьох екземплярів ---
+store1 = Shop("BooksHub", "Книгарня")
+store2 = Shop("GamerWorld", "Ігрові товари")
+store3 = Shop("EcoFoods", "Продуктовий магазин")
+
+store1.describe_shop()
+store2.describe_shop()
+store3.describe_shop()
+
+# --- Робота з number_of_units ---
+print("Кількість видів товару:", store.number_of_units)
+
+store.number_of_units = 15
+print("Нове значення:", store.number_of_units)
+
+store.set_number_of_units(30)
+print("Після set_number_of_units:", store.number_of_units)
+
+store.increment_number_of_units(5)
+print("Після increment_number_of_units:", store.number_of_units)
+
+# --- Клас Discount ---
+store_discount = Discount("MegaSale", "Універсальний магазин",
+                          ["ноутбуки", "телефони", "одяг"])
+store_discount.get_discounts_products()
